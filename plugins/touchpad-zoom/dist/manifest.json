@@ -1,0 +1,10 @@
+{
+  "apiVersion": 1,
+  "id": "touchpad-zoom",
+  "name": "Touchpad zoom",
+  "version": "1.0.0",
+  "minAppVersion": "0.6.1",
+  "description": "Adjustable pinch and two-finger scroll zoom speed for the knowledge graph and plan views.",
+  "main": "main.js",
+  "backend": "backend.cjs"
+}

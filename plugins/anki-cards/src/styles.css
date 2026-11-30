@@ -1,0 +1,54 @@
+.ac-root { color: var(--foreground, inherit); font-size: 14px; line-height: 1.5; }
+.ac-main { padding: 16px; max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+.ac-root [hidden] { display: none !important; }
+.ac-root .ac-toolbar, .ac-root .ac-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.ac-root .ac-button, .ac-root .ac-picker { display: inline-flex; }
+.ac-root .ac-muted { color: var(--muted-foreground, #888); font-size: 12px; }
+.ac-root .ac-wrap { overflow-wrap: anywhere; }
+.ac-root .ac-error { color: var(--destructive, #dc5555); white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+.ac-root .ac-error:empty, .ac-root .ac-status:empty, .ac-root .ac-send-result:empty { display: none; }
+.ac-root .ac-status, .ac-root .ac-send-result { margin: 0; }
+.ac-root .ac-input { display: block; width: 100%; border: 1px solid var(--border, #8886); border-radius: 6px; padding: 7px 10px; background: var(--background, transparent); color: inherit; font: inherit; }
+.ac-root textarea.ac-input { min-height: 130px; resize: vertical; }
+.ac-root .ac-field { display: block; margin: 0 0 14px; }
+.ac-root .ac-label { display: block; font-weight: 600; margin-bottom: 5px; font-size: 12px; }
+.ac-root .ac-markdown { overflow-wrap: anywhere; min-width: 0; }
+.ac-root .ac-markdown > :first-child { margin-top: 0; }
+.ac-root .ac-markdown > :last-child { margin-bottom: 0; }
+.ac-root .ac-panel { border: 1px solid var(--border, #8885); border-radius: 10px; padding: 12px; }
+.ac-root .ac-batch p { margin: 0 0 6px; }
+
+.ac-root .ac-connection { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ac-root .ac-connection::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--muted-foreground, #888); flex: none; }
+.ac-root .ac-connection[data-state="ok"]::before { background: #4ade80; }
+.ac-root .ac-connection[data-state="error"]::before { background: var(--destructive, #dc5555); }
+.ac-root .ac-connection[data-state="error"] > .ac-muted { color: var(--destructive, #dc5555); }
+
+.ac-root .ac-drafts { padding: 0; overflow: hidden; }
+.ac-root .ac-drafts-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 10px 12px; border-bottom: 1px solid var(--border, #8885); }
+.ac-root .ac-drafts-summary { font-weight: 600; }
+.ac-root .ac-empty { padding: 16px 12px; margin: 0; }
+.ac-root .ac-fact { padding: 12px; border-bottom: 1px solid var(--border, #8884); }
+.ac-root .ac-fact:last-child { border-bottom: 0; }
+.ac-root .ac-fact-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+.ac-root .ac-fact-name { font-weight: 600; overflow-wrap: anywhere; }
+.ac-root .ac-fact-source { overflow-wrap: anywhere; }
+.ac-root .ac-fact-statement { margin-bottom: 8px; }
+.ac-root .ac-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: start; padding: 10px; margin-top: 8px; border: 1px solid var(--border, #8884); border-radius: 8px; background: var(--card, transparent); }
+.ac-root .ac-card[data-checked="false"] { opacity: .55; }
+.ac-root .ac-card input[type="checkbox"] { margin-top: 4px; accent-color: var(--primary, #888); }
+.ac-root .ac-answer { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border, #8886); }
+.ac-root .ac-card-actions { display: flex; gap: 4px; }
+
+.ac-root .ac-send { position: sticky; bottom: 0; display: flex; align-items: flex-end; gap: 8px; padding: 12px 0; background: var(--background, #fff); flex-wrap: wrap; }
+.ac-root .ac-deck { flex: 1; min-width: 14rem; }
+
+.ac-root .ac-dialog { min-width: min(36rem, 80vw); }
+.ac-root .ac-dialog-heading { font-size: 16px; font-weight: 600; margin: 0 0 12px; }
+.ac-root .ac-dialog .ac-actions { justify-content: flex-end; margin-top: 12px; }
+.ac-root .ac-model-overrides { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+
+@media (max-width: 560px) {
+  .ac-root .ac-card { grid-template-columns: auto minmax(0, 1fr); }
+  .ac-root .ac-card-actions { grid-column: 2; }
+}
